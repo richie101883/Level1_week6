@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Adding Info</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="page-header">
+      <p class="eyebrow">Adding Information</p>
+      <h1>Try this form</h1>
+      <p>This is a local form, data is not sent anyehere.</p>
+    </header>
+    <main>
+      <section class="card" aria-labelledby="welcome-title">
+        <h2 id="welcome-title">Type some useful info</h2>
+        <form id="welcome-form">
+          <label for="nickname-input">What is the meaning of life?</label>
+          <input id="nickname-input" type="text" autocomplete="off">
+          <button type="submit">Show welcome</button>
+        </form>
+        <p id="welcome-message" aria-live="polite">Place your answer above.</p>
+      </section>
+    </main>
+    <footer>
+      <p>All info is fictional classroom content.</p>
+    </footer>
+    <script src="script.js" defer></script>
+  </body>
+</html>
